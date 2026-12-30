@@ -215,6 +215,7 @@
         <img src="images/logo-white.webp" width="420" height="367" alt="獻 烘焙 Iminding Bakery">
         <p class="links">${LINKS.map((l) => `<a href="${l.url}" target="_blank" rel="noopener">${t(l.name)}</a>`).join('')}</p>
         <p class="note">${t(UI.note)}</p>
+        ${UI.translated[lang] ? `<p class="note">${UI.translated[lang]}</p>` : ''}
       </div>
     </footer>`;
 

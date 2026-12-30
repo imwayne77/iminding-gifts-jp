@@ -55,6 +55,12 @@ const UI = {
     ja: '商品内容・価格は2026年12月時点の公式サイトの情報です。最新の情報は、各店舗または公式サイトでご確認ください。',
     en: 'Contents and prices are taken from the official website as of December 2026. Please check in store or online for the latest information.',
   },
+  // 翻譯說明，只在日文、英文版的頁尾顯示
+  translated: {
+    zh: '',
+    ja: 'このページの日本語は、AI翻訳を利用しています。アレルギーや原材料について気になる点は、ご購入前に店舗スタッフにご確認ください。',
+    en: 'This page was translated with the help of AI. If you have any questions about allergens or ingredients, please check with our staff before buying.',
+  },
 };
 
 /* ---------- 得獎 ---------- */
