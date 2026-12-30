@@ -158,7 +158,7 @@
             <div><dt>${t(UI.size)}</dt><dd>${GIFT.size}</dd></div>
             <div><dt>${t(UI.storage)}</dt><dd>${t(GIFT.shelf)}</dd></div>
           </dl>
-          <a class="btn" data-bag-link target="_blank" rel="noopener">${t(UI.shopPage)}</a>
+          <a class="btn" data-bag-link target="_blank" rel="noopener"></a>
         </div>
       </div>
     </section>`;
@@ -274,7 +274,9 @@
     $$('[data-bag-btn]').forEach((x) => x.setAttribute('aria-pressed', x.dataset.bagBtn === id));
     $$('[data-bag-img]').forEach((x) => x.setAttribute('aria-hidden', x.dataset.bagImg !== id));
     $('.bagnote').textContent = t(b.note);
-    $('[data-bag-link]').href = encodeURI(b.url);
+    const link = $('[data-bag-link]');
+    link.href = encodeURI(b.url);
+    link.textContent = t(GIFT.shop).replace('{bag}', t(b.name));
   }
 
   function render() {

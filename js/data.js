@@ -429,6 +429,8 @@ const GIFT = {
     },
   ],
   bagLabel: { zh: '提袋', ja: '手提げ袋', en: 'Bag' },
+  // {bag} 會換成目前選的提袋名稱，連結也跟著換
+  shop: { zh: '到官網看「{bag}」禮盒', ja: '公式サイトで「{bag}」を見る（中国語）', en: 'See {bag} on official site (in Chinese)' },
   sameLabel: { zh: '兩款都一樣', ja: 'どちらの袋でも共通', en: 'Same with either bag' },
   size: '34 × 23.6 × 7.8 cm',
   setsTitle: { zh: '盒內組合，八選一', ja: '選べる8種類の詰め合わせ', en: 'Choose from eight sets' },
