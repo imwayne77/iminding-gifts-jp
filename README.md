@@ -27,6 +27,12 @@
 - 日文 `?lang=ja`
 - 英文 `?lang=en`
 
+## 上線網址
+
+GitHub Pages：<https://imwayne77.github.io/iminding-gifts-jp/>（Settings → Pages → `main` / `(root)`）。推上 `main` 後幾分鐘會自動更新。
+
+改用其他網址時，`index.html` 裡 `og:url` 和 `og:image` 的網址也要一起改，分享到 LINE、Facebook 的預覽圖才會出現。
+
 ## 在電腦上預覽
 
 ```bash
