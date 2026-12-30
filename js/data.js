@@ -461,6 +461,8 @@ const GIFT = {
 
 /* ---------- 達人來訪 ---------- */
 const GUEST = {
+  // 付費合作，這個標示請保留
+  pr: { zh: 'PR 合作', ja: 'PR', en: 'PR · Paid partnership' },
   title: { zh: '日本大胃王 Angela\u00a0佐藤也來過', ja: '「大食い女王」アンジェラ佐藤さんもご来店', en: 'Japanese competitive eater Angela\u00a0Sato stopped by' },
   photo: 'images/guest-angela.webp',
   photoAlt: { zh: 'Angela 佐藤手拿兩盒獻烘焙蛋捲，開心大笑', ja: 'エッグロールの箱を両手に持ち、満面の笑みを見せるアンジェラ佐藤さん', en: 'Angela Sato laughing with a box of egg roll cookies in each hand' },

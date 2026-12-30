@@ -169,6 +169,7 @@
       <div class="wrap">
         <img class="g-photo" src="${GUEST.photo}" width="765" height="867" alt="${t(GUEST.photoAlt)}" loading="lazy">
         <div>
+          <p class="pr">${t(GUEST.pr)}</p>
           <h2>${t(GUEST.title)}</h2>
           <blockquote>
             <p>${t(GUEST.quote)}</p>
