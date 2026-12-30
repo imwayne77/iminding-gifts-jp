@@ -466,7 +466,7 @@ const STORES = {
       map: 'https://maps.app.goo.gl/VawsiiBTtH2BBYb9A',
     },
     {
-      id: 'tainan',
+      id: 'tainan', image: 'images/store-tainan.webp',
       name: { zh: '台南店', ja: '台南店', en: 'Tainan' },
       address: { zh: '台南市中西區慶中街 114 號', ja: '台南市中西区慶中街114号（台南市中西區慶中街114號）', en: 'No. 114, Qingzhong St., West Central Dist., Tainan City' },
       hours: '11:00–19:00', phone: '06-214-7200',
