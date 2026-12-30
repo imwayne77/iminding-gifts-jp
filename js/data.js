@@ -438,7 +438,7 @@ const GIFT = {
       b: { zh: '雙享空心蛋捲 20 支（原味、巧克力）', ja: '2種のエッグロール 20本（フィリングなし／プレーン・チョコレート）', en: '20 unfilled egg roll cookies (original, chocolate)' } },
     { code: 'I', price: 965, image: 'images/set-i.webp',
       a: { zh: '千層捲捲酥 12 條', ja: 'スティックパイ 12本', en: '12 pastry twists' },
-      b: { zh: '布列塔尼鳳梨酥 6 入（鹽之花金鳳）', ja: 'ガレット・ブルトンヌ風パイナップルケーキ 6個（金鑽パイナップル・フルール・ド・セル使用）', en: '6 Breton-style pineapple cakes (Golden Diamond pineapple, fleur de sel)' } },
+      b: { zh: '布列塔尼鳳梨酥 6 入（鹽之花金鳳）', ja: 'ガレット・ブルトンヌ風パイナップルケーキ 6個（金鑽パイナップル・フルール・ド・セル使用）', en: '6 Breton shortbread pineapple cakes (Golden Diamond pineapple, fleur de sel)' } },
     { code: 'D', price: 790,
       a: { zh: '雙享包餡蛋捲 20 支', ja: '2種のフィリング入りエッグロール 20本', en: '20 filled egg roll cookies (two flavours)' },
       b: { zh: '雙享空心蛋捲 20 支', ja: '2種のエッグロール 20本（フィリングなし）', en: '20 unfilled egg roll cookies (two flavours)' } },
