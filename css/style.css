@@ -157,6 +157,16 @@ blockquote footer { font-size: 14px; opacity: .85; margin-top: 8px; }
 .same .facts { margin-top: 0; } .same .facts dd { font-size: 15px; }
 .same .facts div { border-color: #ecdfd4; }
 
+/* ---------- 達人來訪 ---------- */
+.guest { padding: 48px 0; }
+.guest .wrap { display: grid; gap: 24px; }
+.g-photo { width: 100%; border-radius: 16px; }
+.guest blockquote { margin-top: 14px; padding: 0; border: 0; }
+.guest blockquote footer { color: var(--soft); opacity: 1; }
+.guest figure { margin: 24px 0; }
+.guest figure img { width: 100%; border-radius: 12px; }
+.guest figcaption { font-size: 14px; color: var(--soft); margin-top: 8px; }
+
 /* ---------- 門市 ---------- */
 .stores { background: var(--blush); padding: 48px 0; }
 .stores ul { display: grid; gap: 14px; margin-top: 22px; }
@@ -224,6 +234,7 @@ blockquote footer { font-size: 14px; opacity: .85; margin-top: 8px; }
   .same { padding: 30px 32px; }
   .bags { max-width: 520px; } .bagnote { min-height: 0; }
   .stage { border-radius: 18px; width: calc(100% - 40px); }
+  .guest .wrap { grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
   .stores ul { grid-template-columns: repeat(3, 1fr); }
   .stores li { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
   .stores li > img, .noimg { aspect-ratio: 4 / 3; }

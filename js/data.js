@@ -459,6 +459,19 @@ const GIFT = {
   },
 };
 
+/* ---------- 達人來訪 ---------- */
+const GUEST = {
+  title: { zh: '日本大胃王 Angela\u00a0佐藤也來過', ja: '「大食い女王」アンジェラ佐藤さんもご来店', en: 'Japanese competitive eater Angela\u00a0Sato stopped by' },
+  photo: 'images/guest-angela.webp',
+  photoAlt: { zh: 'Angela 佐藤手拿兩盒獻烘焙蛋捲，開心大笑', ja: 'エッグロールの箱を両手に持ち、満面の笑みを見せるアンジェラ佐藤さん', en: 'Angela Sato laughing with a box of egg roll cookies in each hand' },
+  quote: { zh: '「層次真的超級漂亮，口感酥鬆又輕盈」', ja: '「層が本当に美しくて、食感はサクサクと軽やか」', en: '“The layers are so beautiful, and the texture is crisp and light.”' },
+  quoteBy: { zh: 'Angela 佐藤談千層捲捲酥，摘自 Threads 貼文', ja: 'スティックパイの感想。Threadsの投稿より（原文は中国語・当店訳）', en: 'Angela Sato on our Pastry Twists, from a Threads post (our translation from Chinese)' },
+  sign: 'images/guest-sign.webp',
+  signText: { zh: '禮盒上的親筆簽名，2025 年 12 月 25 日', ja: 'ギフトボックスにいただいた直筆サイン（2025年12月25日）', en: 'A signature on our gift box, 25 December 2025' },
+  link: { zh: '看 Threads 貼文', ja: 'Threadsの投稿を見る（中国語）', en: 'See the Threads post (in Chinese)' },
+  url: 'https://www.threads.com/@angela_satou/post/DT66gS5DzHt',
+};
+
 /* ---------- 門市（依此順序顯示） ---------- */
 const STORES = {
   title: { zh: '門市', ja: '店舗のご案内', en: 'Where to find us' },

@@ -163,6 +163,26 @@
       </div>
     </section>`;
 
+  /* ---------- 達人來訪 ---------- */
+  const guestHTML = () => `
+    <section id="guest" class="guest">
+      <div class="wrap">
+        <img class="g-photo" src="${GUEST.photo}" width="765" height="867" alt="${t(GUEST.photoAlt)}" loading="lazy">
+        <div>
+          <h2>${t(GUEST.title)}</h2>
+          <blockquote>
+            <p>${t(GUEST.quote)}</p>
+            <footer>${t(GUEST.quoteBy)}</footer>
+          </blockquote>
+          <figure>
+            <img src="${GUEST.sign}" width="1100" height="697" alt="" loading="lazy">
+            <figcaption>${nb(t(GUEST.signText))}</figcaption>
+          </figure>
+          <a class="btn" href="${GUEST.url}" target="_blank" rel="noopener">${t(GUEST.link)}</a>
+        </div>
+      </div>
+    </section>`;
+
   /* ---------- 門市 ---------- */
   const storeHTML = (s) => `
     <li class="${s.main ? 'main' : ''}">
@@ -271,7 +291,7 @@
         </button>
         ${langSwitch()}
       </header>
-      <main>${awardsHTML()}${rollsHTML()}${milleHTML()}${giftHTML()}${storesHTML()}</main>
+      <main>${awardsHTML()}${rollsHTML()}${milleHTML()}${giftHTML()}${guestHTML()}${storesHTML()}</main>
       ${footHTML()}${navHTML()}`;
     setBag(bag);
 
@@ -283,7 +303,7 @@
     spy = new IntersectionObserver((es) => {
       es.forEach((e) => {
         if (!e.isIntersecting) return;
-        const id = e.target.id === 'gift' ? 'gifts' : e.target.id;
+        const id = e.target.id === 'gift' || e.target.id === 'guest' ? 'gifts' : e.target.id;
         $$('[data-tab]').forEach((a) => (a.dataset.tab === id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
