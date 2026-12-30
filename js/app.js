@@ -110,7 +110,7 @@
   /* ---------- 千層捲捲酥 ---------- */
   const milleHTML = () => `
     <section id="gifts" class="mille">
-      <img class="full" src="images/roll-1.webp" width="1280" height="1053" alt="${t(MILLE.name)}" loading="lazy">
+      <img class="full" src="images/roll-1.webp" width="1122" height="1402" alt="${t(MILLE.name)}" loading="lazy">
       <div class="wrap">
         <h2>${t(MILLE.name)}</h2>
         <p class="tag">${nt(MILLE.price)}<small>${t(MILLE.sub)}</small></p>
@@ -134,7 +134,7 @@
         <p class="intro">${t(GIFT.intro)}</p>
       </div>
       <div class="stage">
-        ${GIFT.bags.map((b) => `<img data-bag-img="${b.id}" src="${b.image}" width="1040" height="845" alt="${t(GIFT.name)} ${t(b.name)}">`).join('')}
+        ${GIFT.bags.map((b) => `<img data-bag-img="${b.id}" src="${b.image}" width="1080" height="1080" alt="${t(GIFT.name)} ${t(b.name)}">`).join('')}
       </div>
       <div class="wrap">
         <div class="bags" role="group" aria-label="${t(GIFT.bagLabel)}">
