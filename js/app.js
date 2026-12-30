@@ -57,7 +57,7 @@
         <div class="medals">
           ${AWARDS.itqi.map((m) => `
             <div>
-              <img src="${m.medal}" width="172" height="314" alt="iTQi Superior Taste Award ${m.year}">
+              <div class="medal"><img src="${m.medal}" width="400" height="779" alt="iTQi Superior Taste Award ${m.year}"><i></i><i></i><i></i><i></i></div>
               <p><b>${m.year}</b><strong>${m.score}<small>%</small></strong><span>${t(AWARDS.scoreLabel)}</span></p>
             </div>`).join('')}
         </div>
