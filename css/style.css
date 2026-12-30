@@ -162,7 +162,7 @@ blockquote footer { font-size: 14px; opacity: .85; margin-top: 8px; }
 .noimg { background: var(--green); display: grid; place-items: center; }
 .noimg img { width: 58%; }
 .stores li.main { grid-template-columns: 1fr; padding: 0; }
-.stores li.main > img { aspect-ratio: 16 / 10; border-radius: 0; }
+.stores li.main > img { aspect-ratio: 4 / 3; border-radius: 0; }
 .stores li.main > div { padding: 0 16px 8px; }
 .stores h3 { font-size: 19px; line-height: 1.4; }
 .stores .main h3 { font-size: 24px; }
@@ -225,7 +225,6 @@ blockquote footer { font-size: 14px; opacity: .85; margin-top: 8px; }
   .stores li > img, .noimg { aspect-ratio: 4 / 3; }
   .noimg img { width: 34%; }
   .stores li.main { grid-column: 1 / -1; grid-template: auto / 1fr 1.2fr; align-items: center; }
-  .stores li.main > img { aspect-ratio: 4 / 3; }
   .stores li.main > div { padding: 24px 32px; }
   #sheet { margin: auto; height: min(92svh, 860px); border-radius: 20px; }
 }
