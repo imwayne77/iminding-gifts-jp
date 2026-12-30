@@ -90,6 +90,7 @@
         <b>${nb(t(p.name))}</b>
         <span class="sub">${t(p.sub)}</span>
         <span class="price">${nt(p.price)}<small>${t(p.count)}</small></span>
+        ${p.meat ? `<span class="meat-s">${t(p.meat.short)}</span>` : ''}
         <span class="more">${t(UI.details)}${icon('next')}</span>
       </span>
     </button>`;
@@ -148,7 +149,7 @@
             ${GIFT.sets.map((s) => `
               <li${s.image ? ' class="has"' : ''}>
                 ${s.image ? `<img src="${s.image}" width="291" height="200" alt="" loading="lazy">` : ''}
-                <div><p class="code"><b>${s.code}</b><strong>${nt(s.price)}</strong></p><p>${paren(t(s.a))}</p><p>${paren(t(s.b))}</p></div>
+                <div><p class="code"><b>${s.code}</b><strong>${nt(s.price)}</strong></p><p>${paren(t(s.a))}</p><p>${paren(t(s.b))}</p>${s.meat ? `<p class="meat">${t(s.meat.full)}</p>` : ''}</div>
               </li>`).join('')}
           </ul>
           <dl class="facts">
@@ -218,6 +219,7 @@
           <h2 id="sheet-title">${t(p.name)}</h2>
           <p class="sub">${t(p.sub)}${lang !== 'zh' ? ` <span lang="zh-Hant-TW">${p.name.zh}</span>` : ''}</p>
           <p class="tag">${nt(p.price)}<small>${t(UI.perBox)}</small></p>
+          ${p.meat ? `<p class="meat">${t(p.meat.full)}</p>` : ''}
           <p class="desc">${lines(t(p.desc))}</p>
           ${p.tip ? `<p class="tip">${t(p.tip)}</p>` : ''}
           <dl>

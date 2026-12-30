@@ -106,6 +106,8 @@ blockquote footer { font-size: 14px; opacity: .85; margin-top: 8px; }
 .sub { display: block; font-size: 14px; color: var(--soft); }
 .price { display: block; margin-top: 4px; font-weight: 700; }
 .price small, .tag small { font-weight: 400; font-size: 14px; color: var(--soft); margin-left: 8px; }
+.meat-s { display: block; font-size: 14px; font-weight: 700; color: #9a3412; }
+.meat, .sets p.meat { margin-top: 10px; background: #fbe6dc; color: #8a2c0e; border-radius: 10px; padding: 10px 14px; font-size: 15px; line-height: 1.6; }
 .more { display: inline-flex; align-items: center; font-size: 14px; font-weight: 700; color: var(--green); padding: 6px 0; }
 .more .ic { width: 16px; height: 16px; }
 .shelf { margin-top: 24px; font-size: 14px; color: var(--soft); }

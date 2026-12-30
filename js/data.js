@@ -148,6 +148,16 @@ const STORE3M = {
 const PACK23 = { zh: '23 支（345 公克 ±10%）', ja: '23本（345g ±10%）', en: '23 pieces (345 g ±10%)' };
 const PURE = { zh: '0 添加物、0 防腐劑', ja: '添加物・保存料不使用', en: 'No additives, no preservatives' };
 
+// 含肉商品的入境提醒：short 放在商品卡，full 放在商品詳情與禮盒組合
+const MEAT = {
+  short: { zh: '不可帶入日本', ja: '日本への持ち帰り不可', en: 'Cannot be taken into Japan' },
+  full: {
+    zh: '含豬肉。日本等許多國家禁止旅客攜帶肉製品入境，請在台灣享用。',
+    ja: '豚肉を使用しているため、日本へはお持ち帰りいただけません。台湾でお召し上がりください。',
+    en: 'Contains pork. Japan and many other countries do not let travellers bring in meat products, so please enjoy this in Taiwan.',
+  },
+};
+
 const PRODUCTS = [
   {
     id: 'mix',
@@ -296,6 +306,7 @@ const PRODUCTS = [
     name: { zh: '經典肉鬆', ja: '豚肉のでんぶ（肉鬆）', en: 'Classic Pork Floss' },
     sub: { zh: '鹹甜交織', ja: '甘じょっぱい味わい', en: 'Savoury and sweet' },
     pork: { zh: '含豬肉', ja: '豚肉使用', en: 'Contains pork' },
+    meat: MEAT,
     desc: {
       zh: '鹹甜交織，蛋香昇華。',
       ja: '甘さと塩気が重なり合い、卵の香りがいっそう引き立ちます。',
@@ -426,7 +437,7 @@ const GIFT = {
     { code: 'D', price: 790,
       a: { zh: '雙享包餡蛋捲 20 支', ja: '2種の餡入りエッグロール 20本', en: '20 filled egg rolls (two flavours)' },
       b: { zh: '雙享空心蛋捲 20 支', ja: '2種の空洞エッグロール 20本', en: '20 hollow egg rolls (two flavours)' } },
-    { code: 'E', price: 1030,
+    { code: 'E', price: 1030, meat: MEAT,
       a: { zh: '經典肉鬆蛋捲 23 支（含豬肉）', ja: '豚肉でんぶのエッグロール 23本（豚肉使用）', en: '23 pork floss egg rolls (contains pork)' },
       b: { zh: '綜合三拼蛋捲 23 支', ja: '3種ミックスのエッグロール 23本', en: '23 assorted egg rolls' } },
     { code: 'G', price: 790,
