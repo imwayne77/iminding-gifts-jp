@@ -20,8 +20,8 @@ const UI = {
   },
   title: {
     zh: '獻烘焙 蛋捲與禮盒',
-    ja: 'Iminding Bakery（獻 烘焙）｜台湾・台中のエッグロールとギフト',
-    en: 'Iminding Bakery | Egg roll cookies and gifts from Taichung, Taiwan',
+    ja: 'Iminding Bakery（獻 烘焙）台湾・台中｜エッグロールとギフト',
+    en: 'Iminding Bakery, Taichung, Taiwan | Egg roll cookies and gifts',
   },
   langLabel: { zh: '切換語言', ja: '言語を切り替える', en: 'Change language' },
   home: { zh: '回到選擇語言', ja: '言語選択に戻る', en: 'Back to language selection' },
@@ -144,8 +144,8 @@ const ROLLS = {
   title: { zh: '包餡蛋捲', ja: 'フィリングたっぷりのエッグロール', en: 'Egg roll cookies, packed with filling' },
   intro: {
     zh: '最盈滿的內餡，最心誠的祝獻。酥脆蛋捲從頭到尾填滿內餡，共八款。',
-    ja: '台湾みやげの定番、エッグロール（蛋捲）。サクサクの生地に、端から端までフィリングをぎっしり詰めました。全8種類。',
-    en: 'Not the fried kind: Taiwanese egg rolls (蛋捲) are thin, crisp cookies rolled into tubes. Ours are filled from end to end and come in eight varieties.',
+    ja: '台湾みやげの定番、エッグロール（蛋捲）。サクサクの生地に、端から端までフィリングがぎっしり。全8種類。',
+    en: 'Not the fried kind: Taiwanese egg rolls (蛋捲) are thin, crisp cookies rolled into tubes. These are filled from end to end and come in eight varieties.',
   },
   shelf: { zh: '未拆封常溫可放 3 個月', ja: '賞味期限：未開封・常温で3か月', en: 'Shelf life: 3 months unopened at room temperature' },
 };
@@ -208,8 +208,8 @@ const PRODUCTS = [
     sub: { zh: '清爽最順口', ja: 'すっきり軽い後味', en: 'Light and smooth' },
     desc: {
       zh: '主打「順口」的原味牛奶，以五分輕乳比例，將輕奢奶味與鮮蛋色香融於一體，尋常奶蛋的滋味極致昇華，一支一口不膩味！',
-      ja: '軽い口当たりのミルク味。ミルクの量をあえて控えめにし、上品なコクと新鮮な卵の香りを引き出しました。親しみのある味わいなのに、どこか上質。飽きのこないおいしさです。',
-      en: 'Smooth and light. We keep the milk subtle so that the aroma of fresh egg comes through. A familiar taste at its very best, and never heavy.',
+      ja: '軽い口当たりのミルク味。ほどよいミルクのコクに、新鮮な卵の香りがふわりと広がります。親しみのある味わいなのに、どこか上質。飽きのこないおいしさです。',
+      en: 'Smooth and light. The milk is subtle, so the aroma of fresh egg comes through. A familiar taste at its very best, and never heavy.',
     },
     contents: PACK23, pure: PURE, diet: LOVO, storage: STORE3M,
     ingredients: {
@@ -251,9 +251,9 @@ const PRODUCTS = [
     name: { zh: '顆粒花生', ja: 'つぶつぶピーナッツ', en: 'Crunchy Peanut' },
     sub: { zh: '濃香有層次', ja: '濃厚な香り、粒の食感', en: 'Rich, with a little crunch' },
     desc: {
-      zh: '主打「濃郁」的顆粒花生，滿滿溢出的濃醬香，包覆外層蛋捲酥脆的口感，不時點綴的細顆粒，食韻濃烈直衝舌尖，嚼感極富層次！',
-      ja: '濃厚なピーナッツ味。サクサクの生地に、ピーナッツペーストをあふれるほど詰めました。ところどころに残した粒が、香ばしさと食感のアクセントに。',
-      en: 'Our richest classic. A crisp shell is filled to overflowing with peanut paste, with small pieces of peanut left in for crunch.',
+      zh: '獨家花生配方，保有花生醬的滑順，也吃得到花生顆粒的口感。完美比例的花生香氣裡，帶一點點鹹香。',
+      ja: '独自配合のピーナッツフィリング。ピーナッツバターのなめらかさはそのままに、つぶつぶの食感も楽しめます。絶妙なバランスの香ばしさに、ほんのり塩気がきいた味わいです。',
+      en: 'An exclusive peanut recipe with the smoothness of peanut butter and the crunch of peanut pieces. The nutty aroma is perfectly balanced, with just a hint of salt.',
     },
     contents: PACK23, pure: PURE, diet: LOVO, storage: STORE3M,
     ingredients: {
@@ -274,8 +274,8 @@ const PRODUCTS = [
     sub: { zh: '優雅英倫風味', ja: '英国紅茶の上品な香り', en: 'Elegant and fragrant' },
     desc: {
       zh: '優雅英倫風味，茶香醇而誘人。獻烘焙攜手唐寧茶（TWININGS）共同推出獨家茶蛋捲，選用榮獲英國皇室認證的茶中精品。',
-      ja: '華やかに広がる、アールグレイの香り。英国王室御用達の紅茶ブランド「トワイニング（TWININGS）」と共同開発した、当店だけのエッグロールです。',
-      en: 'A deep, inviting Earl Grey aroma. Created together with Twinings, holder of a British Royal Warrant, and available only from us.',
+      ja: '華やかに広がる、アールグレイの香り。英国王室御用達の紅茶ブランド「トワイニング（TWININGS）」とのコラボレーションによる、当店限定のエッグロールです。',
+      en: 'A deep, inviting Earl Grey aroma. A collaboration with Twinings, holder of a British Royal Warrant, sold only at Iminding Bakery.',
     },
     contents: PACK23, pure: PURE, diet: LOVO, storage: STORE3M,
     ingredients: {
@@ -473,7 +473,7 @@ const GUEST = {
   pr: { zh: 'PR 合作', ja: 'PR', en: 'PR · Paid partnership' },
   title: { zh: '日本大胃王 Angela\u00a0佐藤也來過', ja: '「大食い女王」アンジェラ佐藤さんもご来店', en: 'Japanese competitive eater Angela\u00a0Sato stopped by' },
   photo: 'images/guest-angela.webp',
-  photoAlt: { zh: 'Angela 佐藤手拿兩盒獻烘焙蛋捲，開心大笑', ja: 'エッグロールの箱を両手に持ち、満面の笑みを見せるアンジェラ佐藤さん', en: 'Angela Sato laughing with a box of egg roll cookies in each hand' },
+  photoAlt: { zh: 'Angela 佐藤手拿兩盒蛋捲，開心大笑', ja: 'エッグロールの箱を両手に持ち、満面の笑みを見せるアンジェラ佐藤さん', en: 'Angela Sato laughing with a box of egg roll cookies in each hand' },
   quote: { zh: '「層次真的超級漂亮，口感酥鬆又輕盈」', ja: '「層が本当に美しくて、食感はサクサクと軽やか」', en: '“The layers are so beautiful, and the texture is crisp and light.”' },
   quoteBy: { zh: 'Angela 佐藤談千層捲捲酥，摘自 Threads 貼文', ja: 'スティックパイの感想。Threadsの投稿より（原文は中国語・当店訳）', en: 'Angela Sato on our Pastry Twists, from a Threads post (our translation from Chinese)' },
   sign: 'images/guest-sign.webp',
