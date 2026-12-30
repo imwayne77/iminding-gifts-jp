@@ -11,6 +11,8 @@
   const t = (o) => (o && typeof o === 'object' && 'zh' in o ? o[lang || 'zh'] : o);
   // 括號內的短字不拆行
   const nb = (s) => s.replace(/[（(][^（）()]{1,16}[）)]/g, (m) => `<span class="nb">${m}</span>`);
+  // 日文長詞只在 ＋ 和 ｜ 後面換行
+  const br = (s) => s.replace(/[＋｜]/g, '$&<wbr>');
   const paren = (s) => s.replace(/\s*([（(].*[）)])$/, '<span class="paren">$1</span>');
   const nt = (n) => 'NT$' + n.toLocaleString('en-US');
   const lines = (s) => s.split('\n').map((x) => `<span class="ln">${x}</span>`).join('');
@@ -72,7 +74,7 @@
           <div>
             <h3>${t(g.name)}</h3>
             <ul>
-              ${g.items.map((i) => `<li><strong>${t(i.prize)}</strong><p>${t(i.name)}<span>${t(i.info)}</span></p></li>`).join('')}
+              ${g.items.map((i) => `<li><strong>${t(i.prize)}</strong><p>${t(i.name)}<span>${br(t(i.info))}</span></p></li>`).join('')}
             </ul>
           </div>`).join('')}
       </div>
@@ -87,7 +89,7 @@
       </span>
       <span class="txt">
         ${flowers(p.colors)}
-        <b>${nb(t(p.name))}</b>
+        <b>${br(nb(t(p.name)))}</b>
         <span class="sub">${t(p.sub)}</span>
         <span class="price">${nt(p.price)}<small>${t(p.count)}</small></span>
         ${p.meat ? `<span class="meat-s">${t(p.meat.short)}</span>` : ''}
@@ -261,6 +263,7 @@
     const ratio = cur ? (line - cur.getBoundingClientRect().top) / cur.offsetHeight : 0;
 
     document.documentElement.lang = LANGS.find((l) => l.code === lang).html;
+    document.title = t(UI.title);
     app.innerHTML = `
       <header class="top">
         <button type="button" class="brand" data-home aria-label="${t(UI.home)}">
